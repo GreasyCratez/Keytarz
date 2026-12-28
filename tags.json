@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "keytarz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "vintage",
+    "analog",
+    "polyphonic",
+    "chorus",
+    "sequencer",
+    "keys",
+    "strings",
+    "bass"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

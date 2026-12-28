@@ -1,0 +1,18 @@
+{
+  "name": "Keytarz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Kytz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/keytarz-arm32.so",
+  "file64": "VST/keytarz-arm64.so",
+  "description": "Strap-on digital-analogue polysynth in the manner of the early 1980s: eight digital oscillators made of square waves at four footages, six-stage envelopes, one low-pass filter shared by all voices, an LFO, a chorus, a step-time sequencer and the numbered parameter table of the original panel. 64 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
